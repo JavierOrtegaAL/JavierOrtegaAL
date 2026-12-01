@@ -1,35 +1,35 @@
 # Hola, soy Javier Ortega Álvarez de Lara 👋
 
-**Backend Python Engineer** especializado en arquitecturas escalables, sistemas de IA aplicados (LLMs, RAG y pipelines de datos), automatización **DevOps** y despliegues en **AWS** y **Azure**.
+**Backend Python Engineer** enfocado en APIs asíncronas, sistemas de **IA aplicada** (RAG, pipelines de datos, LLMs locales y en la nube), **DevOps** y arquitecturas cloud en **AWS** y **Azure**.
 
 ---
 
 ## 🛠️ Stack Tecnológico
 
-* **Lenguaje & Backend:** Python, FastAPI, Pydantic, SQLAlchemy, asyncio, REST / WebSockets
-* **IA & Datos:** Retrieval-Augmented Generation (RAG), LangChain / LlamaIndex, embeddings, bases de datos vectoriales (Qdrant, pgvector), modelos locales y APIs LLM
-* **Cloud (AWS & Azure):**
-  * **AWS:** EC2, ECS / ECR, S3, IAM, Lambda, RDS
-  * **Azure:** Azure Container Apps / AKS, Blob Storage, Azure AI / OpenAI services, App Service, Entra ID
-* **DevOps & Infraestructura:** Docker, Docker Compose, GitHub Actions (CI/CD), Linux, Git, Nginx, Prometheus / Grafana
+- **Backend & APIs:** Python, FastAPI, Pydantic, SQLAlchemy, `asyncio`, REST / WebSockets
+- **IA & Datos:** RAG, segmentación y *embeddings*, bases de datos vectoriales (Qdrant, `pgvector`), modelos locales (Ollama) y APIs LLM (Gemini, OpenAI)
+- **Cloud (AWS & Azure):**
+  - **AWS:** EC2, ECS / ECR, S3, IAM, Lambda, RDS
+  - **Azure:** Azure Container Apps / AKS, Blob Storage, Azure AI / OpenAI Services, App Service, Entra ID
+- **DevOps & Infraestructura:** Docker, Docker Compose, GitHub Actions (CI/CD), Linux, Git, Nginx, Prometheus / Grafana
 
 ---
 
 ## 🚀 Proyectos Destacados
 
-* **[Stock-Assistant](https://github.com/JavierOrtegaAL/StockAssistant-Jupiter.git)** — Aplicación para la gestión de Stock de unos almacenes implementados con diferentes herramientas de IA.
-  * *Stack:* `Python` `FastAPI` `Qdrant` `Docker` `AWS` `RAG` `Gemini` `Ollama` `TypeScript` `HTML` `CSS` `SQL`
+- **[Stock-Assistant](https://github.com/JavierOrtegaAL/StockAssistant-Jupiter.git)** — Sistema de gestión de inventario multi-almacén con flujos RAG, búsqueda vectorial y soporte híbrido de modelos (locales con Ollama y APIs como Gemini) sobre un backend en Python y FastAPI.
+  - *Stack:* `Python` `FastAPI` `Qdrant` `Ollama` `Gemini` `RAG` `Docker` `AWS` `SQL` `TypeScript`
 
 ---
 
 ## 📌 Enfoque de Trabajo
 
-* **Código mantenible y tipado:** diseño modular, validación explícita de contratos y pruebas unitarias/de integración.
-* **Reproducibilidad:** entornos contenerizados, configuración mediante variables de entorno y pipelines CI/CD automatizados.
-* **Arquitectura pragmática:** equilibrio entre rendimiento, coste en nube (AWS/Azure) y simplicidad operativa.
+- **Código mantenible y tipado:** arquitectura modular, validación estricta de datos y pruebas unitarias/de integración.
+- **Reproducibilidad y CI/CD:** entornos contenerizados, gestión limpia de configuración por entorno y automatización de compilación y pruebas.
+- **Arquitectura pragmática:** equilibrio entre latencia, coste operativo en AWS/Azure y simplicidad de mantenimiento.
 
 ---
 
 ## 📫 Contacto
 
-* **LinkedIn:** [www.linkedin.com/in/javier-ortega-alvarez/](www.linkedin.com/in/javier-ortega-alvarez/)
+- **LinkedIn:** [https://www.linkedin.com/in/javier-ortega-alvarez/](https://www.linkedin.com/in/javier-ortega-alvarez/)
