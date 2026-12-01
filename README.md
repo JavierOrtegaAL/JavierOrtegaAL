@@ -1,4 +1,4 @@
-# Hola, soy [Javier Ortega Álvarez de Lara] 👋
+# Hola, soy Javier Ortega Álvarez de Lara 👋
 
 **Backend Python Engineer** especializado en arquitecturas escalables, sistemas de IA aplicados (LLMs, RAG y pipelines de datos), automatización **DevOps** y despliegues en **AWS** y **Azure**.
 
@@ -17,8 +17,8 @@
 
 ## 🚀 Proyectos Destacados
 
-* **[Stock-Assistant]** — Aplicación para la gestión de Stock de unos almacenes implementados con diferentes herramientas de IA.
-  * *Stack:* `Python` `FastAPI` `Qdrant` `Docker` `AWS` `RAG` 
+* **Stock-Assistant** — Aplicación para la gestión de Stock de unos almacenes implementados con diferentes herramientas de IA.
+  * *Stack:* `Python` `FastAPI` `Qdrant` `Docker` `AWS` `RAG` `Gemini` `Ollama``TypeScript` `HTML` `CSS` `SQL`
 
 ---
 
