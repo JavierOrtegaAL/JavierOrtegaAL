@@ -1,6 +1,6 @@
 # Hola, soy Javier Ortega Álvarez de Lara 👋
 
-**Backend Python Engineer** enfocado en APIs asíncronas, sistemas de **IA aplicada** (RAG, pipelines de datos, LLMs locales y en la nube), **DevOps** y arquitecturas cloud en **AWS** y **Azure**.
+Soy desarrollador de software con experiencia en tecnologías frontend y backend, principalmente **Angular**, **TypeScript**, **Java** y **Spring Boot**. Actualmente estoy orientando mi carrera hacia **Python** y la inteligencia artificial generativa, especializándome mediante el **Máster en IA, Cloud Computing y DevOps** de PontIA..
 
 ---
 
