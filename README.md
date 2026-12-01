@@ -6,7 +6,7 @@ Soy desarrollador de software con experiencia en tecnologías frontend y backend
 
 ## 🛠️ Stack Tecnológico
 
-- **Backend & APIs:** Python, FastAPI, Pydantic, SQL, Django, asyncio, REST / WebSockets
+- **Backend & APIs:** Python, FastAPI, Pydantic, Django, SQL / PostgreSQL, SQLAlchemy, asyncio, REST / WebSockets
 - **IA & Datos:** RAG, segmentación y *embeddings*, bases de datos vectoriales (Qdrant, pgvector), modelos locales (Ollama) y APIs LLM (Gemini, OpenAI)
 - **Cloud (AWS & Azure):**
   - **AWS:** EC2, ECS / ECR, S3, IAM, Lambda, RDS
