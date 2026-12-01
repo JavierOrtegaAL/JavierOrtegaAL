@@ -7,7 +7,7 @@ Soy desarrollador de software con experiencia en tecnologías frontend y backend
 ## 🛠️ Stack Tecnológico
 
 - **Backend & APIs:** Python, FastAPI, Pydantic, SQL, Django, asyncio, REST / WebSockets
-- **IA & Datos:** RAG, segmentación y *embeddings*, bases de datos vectoriales (Qdrant, `pgvector`), modelos locales (Ollama) y APIs LLM (Gemini, OpenAI)
+- **IA & Datos:** RAG, segmentación y *embeddings*, bases de datos vectoriales (Qdrant, pgvector), modelos locales (Ollama) y APIs LLM (Gemini, OpenAI)
 - **Cloud (AWS & Azure):**
   - **AWS:** EC2, ECS / ECR, S3, IAM, Lambda, RDS
   - **Azure:** Azure Container Apps / AKS, Blob Storage, Azure AI / OpenAI Services, App Service, Entra ID
