@@ -17,12 +17,8 @@
 
 ## 🚀 Proyectos Destacados
 
-* **[Nombre del Proyecto 1]** — Servicio backend asíncrono en Python con arquitectura RAG y búsqueda vectorial para consultas sobre documentación técnica.
-  * *Stack:* `Python` `FastAPI` `Qdrant` `Docker` `AWS`
-* **[Nombre del Proyecto 2]** — Pipeline automatizado de ingestión, procesamiento y despliegue continuo con contenedores y pruebas automatizadas.
-  * *Stack:* `Python` `GitHub Actions` `Docker` `Azure` `PostgreSQL`
-* **[Nombre del Proyecto 3]** — API de servicios y microservicios con validación estricta de datos, migraciones controladas y observabilidad.
-  * *Stack:* `FastAPI` `SQLAlchemy` `PostgreSQL` `CI/CD`
+* **[Stock-Assistant]** — Aplicación para la gestión de Stock de unos almacenes implementados con diferentes herramientas de IA.
+  * *Stack:* `Python` `FastAPI` `Qdrant` `Docker` `AWS` `RAG` 
 
 ---
 
@@ -36,4 +32,4 @@
 
 ## 📫 Contacto
 
-* **LinkedIn:** [https://www.linkedin.com/in/tu-usuario/](www.linkedin.com/in/javier-ortega-alvarez/)
+* **LinkedIn:** [www.linkedin.com/in/javier-ortega-alvarez/](www.linkedin.com/in/javier-ortega-alvarez/)
