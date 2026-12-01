@@ -18,7 +18,7 @@
 ## 🚀 Proyectos Destacados
 
 * **[Stock-Assistant](https://github.com/JavierOrtegaAL/StockAssistant-Jupiter.git)** — Aplicación para la gestión de Stock de unos almacenes implementados con diferentes herramientas de IA.
-  * *Stack:* `Python` `FastAPI` `Qdrant` `Docker` `AWS` `RAG` `Gemini` `Ollama``TypeScript` `HTML` `CSS` `SQL`
+  * *Stack:* `Python` `FastAPI` `Qdrant` `Docker` `AWS` `RAG` `Gemini` `Ollama` `TypeScript` `HTML` `CSS` `SQL`
 
 ---
 
